@@ -18,7 +18,7 @@ const tabs = [
   { href: "/conversation", icon: "💬", label: "Conversation" },
   { href: "/friends", icon: "👥", label: "Friends" },
   { href: "/games", icon: "🎮", label: "Mini Games" },
-  { href: "/my-pup", icon: "🐶", label: "My Pup" },
+  { href: "/my-pup", icon: "🐶", label: "두리" },
 ];
 
 export default function BottomNav() {

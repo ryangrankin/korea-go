@@ -20,7 +20,7 @@ export default function MyPupPage() {
   return (
     <main className="basic-page">
       <div className="basic-container">
-        <h1>My Pup 🐶</h1>
+        <h1>두리 🐶</h1>
         <p className="page-description">
           Finish lessons to unlock Korean food, music, and culture accessories, then dress up
           your travel buddy.
