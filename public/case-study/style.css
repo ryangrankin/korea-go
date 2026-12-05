@@ -1015,3 +1015,60 @@ footer {
     background: #28639F;
     color: white;
 }
+
+/* =========================================
+   WIREFRAMES
+   ========================================= */
+
+.wireframe-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin: 24px 0 12px;
+}
+
+.wireframe-grid a,
+.digital-wireframe a {
+    display: block;
+    background: #F2F6FA;
+    border: 1px solid #e0e8f0;
+    border-radius: 12px;
+    padding: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: zoom-in;
+}
+
+.wireframe-grid img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    display: block;
+}
+
+.wireframe-grid a:hover,
+.digital-wireframe a:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.digital-wireframe {
+    max-width: 1000px;
+    margin: 24px auto 12px;
+}
+
+.digital-wireframe img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .wireframe-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .wireframe-grid img {
+        height: 220px;
+    }
+}
